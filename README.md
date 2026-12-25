@@ -7,8 +7,6 @@
 [![Release](https://img.shields.io/github/v/release/zyvorai/zyvor-cloud-netconfig)](https://github.com/zyvorai/zyvor-cloud-netconfig/releases)
 [![Rust](https://img.shields.io/badge/Rust-2021-dea584?logo=rust&logoColor=white)](Cargo.toml)
 
-[![Book a demo](https://img.shields.io/badge/Book_a_demo-0071e3?style=for-the-badge)](https://zyvor.dev/schedule?utm_source=github&utm_medium=cloud-netconfig&utm_campaign=readme_hero)
-[![30-day PoC](https://img.shields.io/badge/30--day_PoC-000000?style=for-the-badge)](https://zyvor.dev/poc?utm_source=github&utm_medium=cloud-netconfig&utm_campaign=readme_hero)
 [![Quickstart](https://img.shields.io/badge/Quickstart_make_install_+_systemd-64d2ff?style=for-the-badge)](#quickstart)
 
 ![cloud-netconfig — automatic multi-cloud Linux networking](docs/social/cloud-netconfig-hero-dark.jpg)
@@ -184,7 +182,6 @@ Supported multi-cloud rollouts, SLAs, and Zyvor Platform migration integration �
 cloud-netconfig is source-available, maintained by **Susant Sahani** · [Zyvor AI Labs](https://zyvor.dev/?utm_source=github&utm_medium=cloud-netconfig&utm_campaign=readme_footer)
 
 - **Enterprise / production:** [zyvor.dev/contact](https://zyvor.dev/contact?utm_source=github&utm_medium=cloud-netconfig&utm_campaign=readme_footer) · [sales@zyvor.dev](mailto:sales@zyvor.dev)
-- **Demo and PoC:** [Book a demo](https://zyvor.dev/schedule?utm_source=github&utm_medium=cloud-netconfig&utm_campaign=readme_footer) · [30-day PoC](https://zyvor.dev/poc?utm_source=github&utm_medium=cloud-netconfig&utm_campaign=readme_footer)
 - **Issues:** [GitHub Issues](https://github.com/zyvorai/zyvor-cloud-netconfig/issues)
 
 ## License
