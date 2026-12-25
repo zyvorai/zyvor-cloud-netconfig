@@ -2,7 +2,7 @@
 
 Configuration, CLI, development, troubleshooting, and the enterprise offering.
 
-[Back to the README](../README.md)
+[Back to the README](https://github.com/zyvorai/zyvor-cloud-netconfig/blob/main/README.md)
 
 ## Configuration
 
@@ -32,7 +32,7 @@ network:
     policy_routing: true
 ```
 
-Annotated reference: [distribution/etc/cloud-network/config.yaml](../distribution/etc/cloud-network/config.yaml). Examples: [AWS](../distribution/etc/cloud-network/examples/aws.yaml) · [Azure](../distribution/etc/cloud-network/examples/azure.yaml) · [GCP](../distribution/etc/cloud-network/examples/gcp.yaml) · [multi-interface](../distribution/etc/cloud-network/examples/multi-interface.yaml) · [production](../distribution/etc/cloud-network/examples/production.yaml).
+Annotated reference: [distribution/etc/cloud-network/config.yaml](https://github.com/zyvorai/zyvor-cloud-netconfig/blob/main/distribution/etc/cloud-network/config.yaml). Examples: [AWS](https://github.com/zyvorai/zyvor-cloud-netconfig/blob/main/distribution/etc/cloud-network/examples/aws.yaml) · [Azure](https://github.com/zyvorai/zyvor-cloud-netconfig/blob/main/distribution/etc/cloud-network/examples/azure.yaml) · [GCP](https://github.com/zyvorai/zyvor-cloud-netconfig/blob/main/distribution/etc/cloud-network/examples/gcp.yaml) · [multi-interface](https://github.com/zyvorai/zyvor-cloud-netconfig/blob/main/distribution/etc/cloud-network/examples/multi-interface.yaml) · [production](https://github.com/zyvorai/zyvor-cloud-netconfig/blob/main/distribution/etc/cloud-network/examples/production.yaml).
 
 ## CLI
 
