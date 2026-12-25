@@ -120,7 +120,7 @@ function EnterpriseCTA() {
             Need supported multi-cloud rollouts?
           </Heading>
           <p className={styles.enterpriseCopy}>
-            Running cloud-netconfig requires a commercial license. Zyvor Enterprise
+            Running cloud-netconfig requires a commercial license beyond the free grants of the Free Use Addendum. Zyvor Enterprise
             adds SLAs, professional services, and HyperSDK migration
             integration for production multi-cloud fleets.
           </p>
