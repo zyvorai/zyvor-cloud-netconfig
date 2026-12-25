@@ -3,7 +3,7 @@
 # cloud-netconfig
 
 [![CI](https://github.com/zyvorai/zyvor-cloud-netconfig/actions/workflows/ci.yml/badge.svg)](https://github.com/zyvorai/zyvor-cloud-netconfig/actions/workflows/ci.yml)
-[![License: Zyvor Production](https://img.shields.io/badge/license-Zyvor%20Production%201.0-blue.svg)](LICENSE.txt)
+[![License: Zyvor Production v2.0](https://img.shields.io/badge/License-Zyvor%20Production%20v2.0-0071e3)](LICENSE.txt)
 [![Release](https://img.shields.io/github/v/release/zyvorai/zyvor-cloud-netconfig)](https://github.com/zyvorai/zyvor-cloud-netconfig/releases)
 [![Rust](https://img.shields.io/badge/Rust-2021-dea584?logo=rust&logoColor=white)](Cargo.toml)
 
@@ -189,25 +189,8 @@ cloud-netconfig is source-available, maintained by **Susant Sahani** · [Zyvor A
 
 ## License
 
-cloud-netconfig is source-available under the **[Zyvor Production Licence v2.0](LICENSE.txt)** (SPDX `LicenseRef-Zyvor-Production-2.0`, also in [LICENSES/](LICENSES/LicenseRef-Zyvor-Production-2.0.txt); see [NOTICE](NOTICE)).
+Source-available under the [Zyvor Production Licence v2.0](LICENSE.txt) (SPDX `LicenseRef-Zyvor-Production-2.0`). Copyright © 2026 Zyvor AI Labs Private Limited.
 
-- A 30-day trial is available on request from sales@zyvor.dev (a paid evaluation Order at no charge); production and any other use needs a paid Order under the Zyvor Production Licence v2.0. Buy / get a quote: [zyvor.dev/buy](https://zyvor.dev/buy) · [sales@zyvor.dev](mailto:sales@zyvor.dev).
-- **Price:** INR 999 per host per year incl. 18% GST in India; US$10 per host per year excl. tax elsewhere. Buy: [zyvor.dev/buy](https://zyvor.dev/buy). Orders of USD 5,000 or more and quotes are invoiced in USD through Skydo.
+**Free, with no order** ([Cloud Netconfig Free Use Addendum](FREE-USE-ADDENDUM.md)): evaluate on any number of nodes for 60 days (no production use), or run up to 3 nodes, production included. Other use needs a paid Order.
 
 **Zyvor Enterprise** adds what production teams ask for: supported releases, deployment and upgrade guidance, priority incident triage, a named technical contact and 24x7 critical intake. Plans and terms: [docs/SUBSCRIPTION-MODEL.md](docs/SUBSCRIPTION-MODEL.md) · [Pricing](https://zyvor.dev/pricing?utm_source=github&utm_medium=cloud-netconfig&utm_campaign=readme_license) · [sales@zyvor.dev](mailto:sales@zyvor.dev).
-
-Report vulnerabilities privately per [SECURITY.md](SECURITY.md).
-
----
-
-<div align="center">
-
-### Stop hand-writing route tables for every NIC
-
-[![Book a demo](https://img.shields.io/badge/Book_a_demo-0071e3?style=for-the-badge)](https://zyvor.dev/schedule?utm_source=github&utm_medium=cloud-netconfig&utm_campaign=readme_footer)
-[![30-day PoC](https://img.shields.io/badge/Start_a_30--day_PoC-000000?style=for-the-badge)](https://zyvor.dev/poc?utm_source=github&utm_medium=cloud-netconfig&utm_campaign=readme_footer)
-[![Pricing](https://img.shields.io/badge/Pricing-1d1d1f?style=for-the-badge)](https://zyvor.dev/pricing?utm_source=github&utm_medium=cloud-netconfig&utm_campaign=readme_footer)
-[![Contact sales](https://img.shields.io/badge/Contact_sales-64d2ff?style=for-the-badge)](mailto:sales@zyvor.dev?subject=cloud-netconfig)
-[![Star on GitHub](https://img.shields.io/github/stars/zyvorai/zyvor-cloud-netconfig?style=for-the-badge&logo=github&label=Star&color=2997ff)](https://github.com/zyvorai/zyvor-cloud-netconfig)
-
-</div>
