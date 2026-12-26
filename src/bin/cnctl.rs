@@ -176,7 +176,7 @@ async fn apply_config(config_path: &str, dry_run: bool) -> anyhow::Result<()> {
 
     // Read and parse the config file
     let config_content = std::fs::read_to_string(config_path)?;
-    let config: conf::Config = serde_yaml::from_str(&config_content)?;
+    let config: conf::Config = serde_saphyr::from_str(&config_content)?;
 
     if dry_run {
         println!("✓ Configuration validation passed");

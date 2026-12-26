@@ -24,12 +24,12 @@ tower = "0.4"
 tower-http = { version = "0.5", features = ["trace"] }
 
 # HTTP client for metadata
-reqwest = { version = "0.11", features = ["json"] }
+reqwest = { version = "0.12", features = ["json"] }
 
 # Serialization/Deserialization
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
-serde_yaml = "0.9"
+serde-saphyr = "3"
 
 # CLI
 clap = { version = "4.4", features = ["derive"] }
@@ -39,11 +39,11 @@ tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
 
 # Netlink for network configuration
-rtnetlink = "0.21"
-netlink-packet-route = "0.30"
-netlink-packet-core = "0.8"
-netlink-proto = "0.12"
-netlink-sys = "0.8"
+rtnetlink = "0.24"
+netlink-packet-route = "0.34"
+netlink-packet-core = "0.9"
+netlink-proto = "0.14"
+netlink-sys = "0.9"
 futures = "0.3"
 
 # System operations
