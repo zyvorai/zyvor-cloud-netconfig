@@ -331,7 +331,7 @@ impl Config {
         };
 
         let config: Config =
-            serde_saphyr::from_str(&config_content).context("Failed to parse config file")?;
+            serde_yaml::from_str(&config_content).context("Failed to parse config file")?;
 
         // Validate configuration
         config.validate()?;
@@ -437,7 +437,7 @@ mod tests {
     #[test]
     fn test_shipped_config_parses() {
         let s = include_str!("../../distribution/etc/cloud-network/config.yaml");
-        let config: Config = serde_saphyr::from_str(s).expect("shipped config.yaml must parse");
+        let config: Config = serde_yaml::from_str(s).expect("shipped config.yaml must parse");
         config.validate().unwrap();
     }
 
