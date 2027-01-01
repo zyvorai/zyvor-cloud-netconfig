@@ -1,0 +1,5 @@
+# cargo-deny configuration. Only licences need settings; the other checks use the defaults.
+[licenses]
+allow = ["MIT", "Apache-2.0", "BSD-3-Clause", "Unicode-3.0"]
+# The licence of this crate itself.
+exceptions = [{ allow = ["LicenseRef-Zyvor-Production-2.0"], crate = "cloud-netconfig" }]
